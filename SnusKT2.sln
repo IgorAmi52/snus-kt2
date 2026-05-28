@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cupid.Contracts", "Cupid.Contracts\Cupid.Contracts.csproj", "{A1397E50-2B17-4D89-8B93-6F9520C8B6EA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cupid.Server", "Cupid.Server\Cupid.Server.csproj", "{E250E01B-9D0D-4F6E-9AE5-3D433BFF53B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cupid.Client", "Cupid.Client\Cupid.Client.csproj", "{BA8B0F14-8BB5-4F5D-8C44-B26DD5F8907B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A1397E50-2B17-4D89-8B93-6F9520C8B6EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1397E50-2B17-4D89-8B93-6F9520C8B6EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1397E50-2B17-4D89-8B93-6F9520C8B6EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1397E50-2B17-4D89-8B93-6F9520C8B6EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E250E01B-9D0D-4F6E-9AE5-3D433BFF53B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E250E01B-9D0D-4F6E-9AE5-3D433BFF53B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E250E01B-9D0D-4F6E-9AE5-3D433BFF53B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E250E01B-9D0D-4F6E-9AE5-3D433BFF53B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA8B0F14-8BB5-4F5D-8C44-B26DD5F8907B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA8B0F14-8BB5-4F5D-8C44-B26DD5F8907B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA8B0F14-8BB5-4F5D-8C44-B26DD5F8907B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA8B0F14-8BB5-4F5D-8C44-B26DD5F8907B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
